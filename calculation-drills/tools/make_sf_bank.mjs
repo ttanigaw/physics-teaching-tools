@@ -54,7 +54,7 @@ function makeSfBank(fixtures){
    const abs=difference<0n?-difference:difference;
    const factor=10n**BigInt(Math.abs(place));
    if(place>=0?(2n*abs>=raw.d*rounded.d*factor):(2n*abs*factor>=raw.d*rounded.d))throw Error("Bad numeric rounding "+id+" "+expected);
-   question={kind:"calculation",statement:`${roman(a)} ${op} ${roman(b)} を計算し、測定値の結果として記録してください。`,operator:op,
+   question={kind:"calculation",statement:exact.length?`${world} ${roman(a)} ${op} ${roman(b)} の計算結果を記録してください。`:`${roman(a)} ${op} ${roman(b)} を計算し、測定値の結果として記録してください。`,operator:op,
      operands:[a,b].map((text,i)=>({text,exact:exact.includes(i)}))};
    answer={type:"formatted_number",display:expected,significant_digits:sig(expected),least_place_exponent:dec(expected).place};
    insight=exact.length?"個数は正確な数なので、掛け算の有効数字を制限しません。":op==="+"||op==="−"?"加減算では最も粗い位を基準にします。": "乗除算では有効数字の少ない測定値を基準にします。";
@@ -107,6 +107,14 @@ function makeSfBank(fixtures){
    explanation:{rule,insight,real_world_context:context,measurement_assumption:"測定値は記録された表示桁まで適切に書かれているものと仮定。実際の不確かさは表示桁だけでは決まらない。"},
    status:"draft"});
  }
+ // diagnostic_pair_id denotes a controlled contrast, never a singleton category or unrelated pair.
+ const groups=new Map();
+ for(const p of problems)if(p.diagnostic_pair_id){
+   const ids=groups.get(p.diagnostic_pair_id)||[];
+   ids.push(p);groups.set(p.diagnostic_pair_id,ids);
+ }
+ for(const [name,items] of groups)if(items.length<2||name==="basic-count")
+   for(const p of items)p.diagnostic_pair_id=null;
  const screens=problems.filter(p=>p.role==="screening"),diagnostics=problems.filter(p=>p.role==="diagnostic");
  if(screens.length!==10||diagnostics.length!==34||problems.length!==44)throw Error("Wrong initial sample counts");
  if(new Set(problems.map(p=>p.id)).size!==problems.length)throw Error("Duplicate ID");
