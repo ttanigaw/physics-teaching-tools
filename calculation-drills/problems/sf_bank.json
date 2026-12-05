@@ -39,10 +39,10 @@
         "SF11",
         "SF17"
       ],
-      "diagnostic_pair_id": "switch-250-12",
+      "diagnostic_pair_id": "switch-250-040",
       "question": {
         "kind": "calculation",
-        "statement": "2.50 × 1.2 を計算し、測定値の結果として記録してください。",
+        "statement": "2.50 × 0.40 を計算し、測定値の結果として記録してください。",
         "operator": "×",
         "operands": [
           {
@@ -50,14 +50,14 @@
             "exact": false
           },
           {
-            "text": "1.2",
+            "text": "0.40",
             "exact": false
           }
         ]
       },
       "answer": {
         "type": "formatted_number",
-        "display": "3.0",
+        "display": "1.0",
         "significant_digits": 2,
         "least_place_exponent": -1
       },
@@ -68,12 +68,14 @@
           "same_rule_used_for_all_operations",
           "significant_zero_removed_in_final_answer"
         ],
-        "notation_features": []
+        "notation_features": [
+          "leading_zero"
+        ]
       },
       "explanation": {
         "rule": "乗除算では測定値の有効数字の少ない方に合わせます。",
-        "insight": "乗除算では有効数字の少ない測定値を基準にします。",
-        "real_world_context": "長さ2.50 cmと1.2 cmの長方形の面積",
+        "insight": "乗除算では有効数字の少ない測定値を基準にします。 同じ2数でも、加算は最後の位、乗算は少ない有効桁数に従います。対照問題と比較しましょう。",
+        "real_world_context": "長さ2.50 cmと0.40 cmの長方形の面積",
         "measurement_assumption": "測定値は記録された表示桁まで適切に書かれているものと仮定。実際の不確かさは表示桁だけでは決まらない。"
       },
       "status": "draft"
@@ -83,14 +85,16 @@
       "role": "screening",
       "primary_skill": "SF11",
       "skill_ids": [
+        "SF03",
         "SF06",
         "SF09",
-        "SF11"
+        "SF11",
+        "SF17"
       ],
-      "diagnostic_pair_id": "switch-250-12",
+      "diagnostic_pair_id": "switch-250-040",
       "question": {
         "kind": "calculation",
-        "statement": "2.50 + 1.2 を計算し、測定値の結果として記録してください。",
+        "statement": "2.50 + 0.40 を計算し、測定値の結果として記録してください。",
         "operator": "+",
         "operands": [
           {
@@ -98,29 +102,33 @@
             "exact": false
           },
           {
-            "text": "1.2",
+            "text": "0.40",
             "exact": false
           }
         ]
       },
       "answer": {
         "type": "formatted_number",
-        "display": "3.7",
-        "significant_digits": 2,
-        "least_place_exponent": -1
+        "display": "2.90",
+        "significant_digits": 3,
+        "least_place_exponent": -2
       },
       "diagnostic": {
         "misconception_tags": [
+          "trailing_zero_discarded",
           "significant_digits_confused_with_place",
           "multiplicative_precision_rule_used_for_addition",
-          "same_rule_used_for_all_operations"
+          "same_rule_used_for_all_operations",
+          "significant_zero_removed_in_final_answer"
         ],
-        "notation_features": []
+        "notation_features": [
+          "leading_zero"
+        ]
       },
       "explanation": {
         "rule": "加減算では最も粗い位まで表記します。",
-        "insight": "加減算では最も粗い位を基準にします。",
-        "real_world_context": "2本の長さ2.50 cmと1.2 cmの合計",
+        "insight": "加減算では最も粗い位を基準にします。 同じ2数でも、加算は最後の位、乗算は少ない有効桁数に従います。対照問題と比較しましょう。",
+        "real_world_context": "2本の長さ2.50 cmと0.40 cmの合計",
         "measurement_assumption": "測定値は記録された表示桁まで適切に書かれているものと仮定。実際の不確かさは表示桁だけでは決まらない。"
       },
       "status": "draft"
@@ -476,7 +484,7 @@
       "diagnostic_pair_id": null,
       "question": {
         "kind": "calculation",
-        "statement": "2.00 − 0.6 を計算し、測定値の結果として記録してください。",
+        "statement": "2.00 − 1.764 を計算し、測定値の結果として記録してください。",
         "operator": "−",
         "operands": [
           {
@@ -484,16 +492,16 @@
             "exact": false
           },
           {
-            "text": "0.6",
+            "text": "1.764",
             "exact": false
           }
         ]
       },
       "answer": {
         "type": "formatted_number",
-        "display": "1.4",
+        "display": "0.24",
         "significant_digits": 2,
-        "least_place_exponent": -1
+        "least_place_exponent": -2
       },
       "diagnostic": {
         "misconception_tags": [
@@ -501,13 +509,11 @@
           "significant_digits_confused_with_place",
           "multiplicative_precision_rule_used_for_subtraction"
         ],
-        "notation_features": [
-          "leading_zero"
-        ]
+        "notation_features": []
       },
       "explanation": {
         "rule": "加減算では最も粗い位まで表記します。",
-        "insight": "加減算では最も粗い位を基準にします。",
+        "insight": "2.00は小数第2位まで、1.764は小数第3位まで記録されています。差の0.236は小数第2位へ丸めて0.24とします。入力の有効数字の桁数をそのまま使う計算ではありません。",
         "real_world_context": "測定した2つの質量の差",
         "measurement_assumption": "測定値は記録された表示桁まで適切に書かれているものと仮定。実際の不確かさは表示桁だけでは決まらない。"
       },
@@ -1419,33 +1425,35 @@
       "role": "diagnostic",
       "primary_skill": "SF11",
       "skill_ids": [
+        "SF06",
         "SF09",
         "SF11"
       ],
-      "diagnostic_pair_id": "switch-drill-450",
+      "diagnostic_pair_id": "switch-drill-1254-13",
       "question": {
         "kind": "calculation",
-        "statement": "4.50 + 1.2 を計算し、測定値の結果として記録してください。",
+        "statement": "12.54 + 1.3 を計算し、測定値の結果として記録してください。",
         "operator": "+",
         "operands": [
           {
-            "text": "4.50",
+            "text": "12.54",
             "exact": false
           },
           {
-            "text": "1.2",
+            "text": "1.3",
             "exact": false
           }
         ]
       },
       "answer": {
         "type": "formatted_number",
-        "display": "5.7",
-        "significant_digits": 2,
+        "display": "13.8",
+        "significant_digits": 3,
         "least_place_exponent": -1
       },
       "diagnostic": {
         "misconception_tags": [
+          "significant_digits_confused_with_place",
           "multiplicative_precision_rule_used_for_addition",
           "same_rule_used_for_all_operations"
         ],
@@ -1453,8 +1461,8 @@
       },
       "explanation": {
         "rule": "加減算では最も粗い位まで表記します。",
-        "insight": "加減算では最も粗い位を基準にします。",
-        "real_world_context": "測定した長さ4.50 cmと1.2 cmの合計",
+        "insight": "加減算では最も粗い位を基準にします。 同じ2数でも、加算は最後の位、乗算は少ない有効桁数に従います。対照問題と比較しましょう。",
+        "real_world_context": "測定した長さ12.54 cmと1.3 cmの合計",
         "measurement_assumption": "測定値は記録された表示桁まで適切に書かれているものと仮定。実際の不確かさは表示桁だけでは決まらない。"
       },
       "status": "draft"
@@ -1467,27 +1475,27 @@
         "SF07",
         "SF11"
       ],
-      "diagnostic_pair_id": "switch-drill-450",
+      "diagnostic_pair_id": "switch-drill-1254-13",
       "question": {
         "kind": "calculation",
-        "statement": "4.50 × 1.2 を計算し、測定値の結果として記録してください。",
+        "statement": "12.54 × 1.3 を計算し、測定値の結果として記録してください。",
         "operator": "×",
         "operands": [
           {
-            "text": "4.50",
+            "text": "12.54",
             "exact": false
           },
           {
-            "text": "1.2",
+            "text": "1.3",
             "exact": false
           }
         ]
       },
       "answer": {
         "type": "formatted_number",
-        "display": "5.4",
+        "display": "16",
         "significant_digits": 2,
-        "least_place_exponent": -1
+        "least_place_exponent": 0
       },
       "diagnostic": {
         "misconception_tags": [
@@ -1498,8 +1506,8 @@
       },
       "explanation": {
         "rule": "乗除算では測定値の有効数字の少ない方に合わせます。",
-        "insight": "乗除算では有効数字の少ない測定値を基準にします。",
-        "real_world_context": "測定した2辺4.50 cmと1.2 cmの面積",
+        "insight": "乗除算では有効数字の少ない測定値を基準にします。 同じ2数でも、加算は最後の位、乗算は少ない有効桁数に従います。対照問題と比較しましょう。",
+        "real_world_context": "測定した2辺12.54 cmと1.3 cmの面積",
         "measurement_assumption": "測定値は記録された表示桁まで適切に書かれているものと仮定。実際の不確かさは表示桁だけでは決まらない。"
       },
       "status": "draft"
@@ -1509,13 +1517,14 @@
       "role": "diagnostic",
       "primary_skill": "SF11",
       "skill_ids": [
+        "SF06",
         "SF09",
         "SF11"
       ],
-      "diagnostic_pair_id": "switch-drill-320",
+      "diagnostic_pair_id": "switch-drill-320-045",
       "question": {
         "kind": "calculation",
-        "statement": "3.20 + 2.0 を計算し、測定値の結果として記録してください。",
+        "statement": "3.20 + 0.45 を計算し、測定値の結果として記録してください。",
         "operator": "+",
         "operands": [
           {
@@ -1523,28 +1532,31 @@
             "exact": false
           },
           {
-            "text": "2.0",
+            "text": "0.45",
             "exact": false
           }
         ]
       },
       "answer": {
         "type": "formatted_number",
-        "display": "5.2",
-        "significant_digits": 2,
-        "least_place_exponent": -1
+        "display": "3.65",
+        "significant_digits": 3,
+        "least_place_exponent": -2
       },
       "diagnostic": {
         "misconception_tags": [
+          "significant_digits_confused_with_place",
           "multiplicative_precision_rule_used_for_addition",
           "same_rule_used_for_all_operations"
         ],
-        "notation_features": []
+        "notation_features": [
+          "leading_zero"
+        ]
       },
       "explanation": {
         "rule": "加減算では最も粗い位まで表記します。",
-        "insight": "加減算では最も粗い位を基準にします。",
-        "real_world_context": "測定した長さ3.20 cmと2.0 cmの合計",
+        "insight": "加減算では最も粗い位を基準にします。 同じ2数でも、加算は最後の位、乗算は少ない有効桁数に従います。対照問題と比較しましょう。",
+        "real_world_context": "測定した長さ3.20 cmと0.45 cmの合計",
         "measurement_assumption": "測定値は記録された表示桁まで適切に書かれているものと仮定。実際の不確かさは表示桁だけでは決まらない。"
       },
       "status": "draft"
@@ -1557,10 +1569,10 @@
         "SF07",
         "SF11"
       ],
-      "diagnostic_pair_id": "switch-drill-320",
+      "diagnostic_pair_id": "switch-drill-320-045",
       "question": {
         "kind": "calculation",
-        "statement": "3.20 × 2.0 を計算し、測定値の結果として記録してください。",
+        "statement": "3.20 × 0.45 を計算し、測定値の結果として記録してください。",
         "operator": "×",
         "operands": [
           {
@@ -1568,14 +1580,14 @@
             "exact": false
           },
           {
-            "text": "2.0",
+            "text": "0.45",
             "exact": false
           }
         ]
       },
       "answer": {
         "type": "formatted_number",
-        "display": "6.4",
+        "display": "1.4",
         "significant_digits": 2,
         "least_place_exponent": -1
       },
@@ -1584,12 +1596,14 @@
           "additive_precision_rule_used_for_multiplication",
           "same_rule_used_for_all_operations"
         ],
-        "notation_features": []
+        "notation_features": [
+          "leading_zero"
+        ]
       },
       "explanation": {
         "rule": "乗除算では測定値の有効数字の少ない方に合わせます。",
-        "insight": "乗除算では有効数字の少ない測定値を基準にします。",
-        "real_world_context": "測定した2辺3.20 cmと2.0 cmの面積",
+        "insight": "乗除算では有効数字の少ない測定値を基準にします。 同じ2数でも、加算は最後の位、乗算は少ない有効桁数に従います。対照問題と比較しましょう。",
+        "real_world_context": "測定した2辺3.20 cmと0.45 cmの面積",
         "measurement_assumption": "測定値は記録された表示桁まで適切に書かれているものと仮定。実際の不確かさは表示桁だけでは決まらない。"
       },
       "status": "draft"
