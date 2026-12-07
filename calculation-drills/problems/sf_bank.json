@@ -2,7 +2,7 @@
   "schema_version": "sf-bank-0.1",
   "created": "2026-12-05",
   "status": "draft",
-  "description": "SF初期問題バンク。複合スクリーニング10問＋個別診断34問。認定用の10/20問セットには不足するため、現時点で習得認定は行わない。",
+  "description": "SF初期問題バンク。複合スクリーニング10問＋個別診断38問。SF09-A/B（加算の位の違い・結果の有効数字桁数の増加）を含む。確認モードの認定には未使用。",
   "conventions": {
     "measured_values": "数値は正確な個数と明示されたものを除き、測定値として扱う。",
     "uncertainty": "学校段階の有効数字計算の簡便規則。真の不確かさは表示桁だけから決めない。",
@@ -23,10 +23,10 @@
     "SF-SC-10"
   ],
   "validation": {
-    "count": 44,
+    "count": 48,
     "screening": 10,
-    "diagnostic": 34,
-    "unique_ids": 44
+    "diagnostic": 38,
+    "unique_ids": 48
   },
   "problems": [
     {
@@ -1240,6 +1240,7 @@
       "id": "SF-D09-01",
       "role": "diagnostic",
       "primary_skill": "SF09",
+      "subskill_id": "SF09-A",
       "skill_ids": [
         "SF06",
         "SF09"
@@ -1271,11 +1272,13 @@
           "significant_digits_confused_with_place",
           "multiplicative_precision_rule_used_for_addition"
         ],
-        "notation_features": []
+        "notation_features": [
+          "different_last_significant_places"
+        ]
       },
       "explanation": {
         "rule": "加減算では最も粗い位まで表記します。",
-        "insight": "加減算では最も粗い位を基準にします。",
+        "insight": "加算では両方の有効数字の桁数を数えてそろえるのではなく、最も粗い位にそろえます。",
         "real_world_context": "測定した長さ2.46 mと1.3 mの合計",
         "measurement_assumption": "測定値は記録された表示桁まで適切に書かれているものと仮定。実際の不確かさは表示桁だけでは決まらない。"
       },
@@ -1326,6 +1329,202 @@
         "rule": "加減算では最も粗い位まで表記します。",
         "insight": "加減算では最も粗い位を基準にします。",
         "real_world_context": "測定した質量1.40 gと0.20 gの合計",
+        "measurement_assumption": "測定値は記録された表示桁まで適切に書かれているものと仮定。実際の不確かさは表示桁だけでは決まらない。"
+      },
+      "status": "draft"
+    },
+    {
+      "id": "SF-D09-03",
+      "role": "diagnostic",
+      "primary_skill": "SF09",
+      "subskill_id": "SF09-A",
+      "skill_ids": [
+        "SF06",
+        "SF09"
+      ],
+      "diagnostic_pair_id": null,
+      "question": {
+        "kind": "calculation",
+        "statement": "5.32 + 1.4 を計算し、測定値の結果として記録してください。",
+        "operator": "+",
+        "operands": [
+          {
+            "text": "5.32",
+            "exact": false
+          },
+          {
+            "text": "1.4",
+            "exact": false
+          }
+        ]
+      },
+      "answer": {
+        "type": "formatted_number",
+        "display": "6.7",
+        "significant_digits": 2,
+        "least_place_exponent": -1
+      },
+      "diagnostic": {
+        "misconception_tags": [
+          "significant_digits_confused_with_place",
+          "multiplicative_precision_rule_used_for_addition"
+        ],
+        "notation_features": [
+          "different_last_significant_places"
+        ]
+      },
+      "explanation": {
+        "rule": "加減算では最も粗い位まで表記します。",
+        "insight": "加算では両方の有効数字の桁数を数えてそろえるのではなく、最も粗い位にそろえます。",
+        "real_world_context": "長さ5.32 mと1.4 mをつないだ合計",
+        "measurement_assumption": "測定値は記録された表示桁まで適切に書かれているものと仮定。実際の不確かさは表示桁だけでは決まらない。"
+      },
+      "status": "draft"
+    },
+    {
+      "id": "SF-D09-04",
+      "role": "diagnostic",
+      "primary_skill": "SF09",
+      "subskill_id": "SF09-B",
+      "skill_ids": [
+        "SF06",
+        "SF09"
+      ],
+      "diagnostic_pair_id": null,
+      "question": {
+        "kind": "calculation",
+        "statement": "9.8 + 3.3 を計算し、測定値の結果として記録してください。",
+        "operator": "+",
+        "operands": [
+          {
+            "text": "9.8",
+            "exact": false
+          },
+          {
+            "text": "3.3",
+            "exact": false
+          }
+        ]
+      },
+      "answer": {
+        "type": "formatted_number",
+        "display": "13.1",
+        "significant_digits": 3,
+        "least_place_exponent": -1
+      },
+      "diagnostic": {
+        "misconception_tags": [
+          "significant_digits_confused_with_place",
+          "multiplicative_precision_rule_used_for_addition"
+        ],
+        "notation_features": [
+          "addition_increases_significant_digit_count"
+        ]
+      },
+      "explanation": {
+        "rule": "加減算では最も粗い位まで表記します。",
+        "insight": "2つの測定値の有効数字がどちらも2桁でも、加算では最後に記録した位を保持します。繰り上がりにより結果が3桁となっても、その位を勝手に削らないでください（例：9.8+3.3=13.1、13ではない）。",
+        "real_world_context": "長さ9.8 cmと3.3 cmをつないだ合計",
+        "measurement_assumption": "測定値は記録された表示桁まで適切に書かれているものと仮定。実際の不確かさは表示桁だけでは決まらない。"
+      },
+      "status": "draft"
+    },
+    {
+      "id": "SF-D09-05",
+      "role": "diagnostic",
+      "primary_skill": "SF09",
+      "subskill_id": "SF09-B",
+      "skill_ids": [
+        "SF06",
+        "SF09"
+      ],
+      "diagnostic_pair_id": null,
+      "question": {
+        "kind": "calculation",
+        "statement": "7.6 + 6.8 を計算し、測定値の結果として記録してください。",
+        "operator": "+",
+        "operands": [
+          {
+            "text": "7.6",
+            "exact": false
+          },
+          {
+            "text": "6.8",
+            "exact": false
+          }
+        ]
+      },
+      "answer": {
+        "type": "formatted_number",
+        "display": "14.4",
+        "significant_digits": 3,
+        "least_place_exponent": -1
+      },
+      "diagnostic": {
+        "misconception_tags": [
+          "significant_digits_confused_with_place",
+          "multiplicative_precision_rule_used_for_addition"
+        ],
+        "notation_features": [
+          "addition_increases_significant_digit_count"
+        ]
+      },
+      "explanation": {
+        "rule": "加減算では最も粗い位まで表記します。",
+        "insight": "2つの測定値の有効数字がどちらも2桁でも、加算では最後に記録した位を保持します。繰り上がりにより結果が3桁となっても、その位を勝手に削らないでください（例：9.8+3.3=13.1、13ではない）。",
+        "real_world_context": "測定した2区間7.6 mと6.8 mの合計",
+        "measurement_assumption": "測定値は記録された表示桁まで適切に書かれているものと仮定。実際の不確かさは表示桁だけでは決まらない。"
+      },
+      "status": "draft"
+    },
+    {
+      "id": "SF-D09-06",
+      "role": "diagnostic",
+      "primary_skill": "SF09",
+      "subskill_id": "SF09-B",
+      "skill_ids": [
+        "SF02",
+        "SF06",
+        "SF09"
+      ],
+      "diagnostic_pair_id": null,
+      "question": {
+        "kind": "calculation",
+        "statement": "0.86 + 0.65 を計算し、測定値の結果として記録してください。",
+        "operator": "+",
+        "operands": [
+          {
+            "text": "0.86",
+            "exact": false
+          },
+          {
+            "text": "0.65",
+            "exact": false
+          }
+        ]
+      },
+      "answer": {
+        "type": "formatted_number",
+        "display": "1.51",
+        "significant_digits": 3,
+        "least_place_exponent": -2
+      },
+      "diagnostic": {
+        "misconception_tags": [
+          "leading_zero_counted",
+          "embedded_zero_ignored",
+          "significant_digits_confused_with_place",
+          "multiplicative_precision_rule_used_for_addition"
+        ],
+        "notation_features": [
+          "leading_zero",
+          "addition_increases_significant_digit_count"
+        ]
+      },
+      "explanation": {
+        "rule": "加減算では最も粗い位まで表記します。",
+        "insight": "2つの測定値の有効数字がどちらも2桁でも、加算では最後に記録した位を保持します。繰り上がりにより結果が3桁となっても、その位を勝手に削らないでください（例：9.8+3.3=13.1、13ではない）。",
+        "real_world_context": "2回の測定で得た体積0.86 Lと0.65 Lの合計",
         "measurement_assumption": "測定値は記録された表示桁まで適切に書かれているものと仮定。実際の不確かさは表示桁だけでは決まらない。"
       },
       "status": "draft"
