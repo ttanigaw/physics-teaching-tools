@@ -66,6 +66,30 @@ Harada, N., & Misono, T. (2023). 中学校数学科第1学年「正負の数」�
 
 **教材への示唆：** 学習者による解法選択、工夫の有用性の実感、異なる経路の許容を設計する際の国内事例。正負の数の指導であり、本教材の各系列に直接同じ効果があるとは限らない。
 
+### xu-2017
+
+Xu, L., Liu, R. D., Star, J. R., Wang, J., Liu, Y., & Zhen, R. (2017). Measures of Potential Flexibility and Practical Flexibility in Equation Solving. *Frontiers in Psychology*, 8, 1368. [DOI・全文](https://doi.org/10.3389/fpsyg.2017.01368)
+
+**研究内容：** 一次方程式における複数方略の知識・効率判断（potential flexibility）と、実際に有利な方法を自発的に選び実行する能力（practical flexibility）を別々に測る方法を検討。複数の解法を知っていても初回の解答で効率的な方法を使う学習者は限られ、両指標間の相関は0.27だった。
+
+**教材への示唆：** [「式変形、次の一手」将来構想](NEXT_MOVE_IN_EQUATION_TRANSFORMATION.md) では選択肢の認識・効率判断・自発的実行を分離し、選択問題での正答と通常問題への転移を別に評価する。測定法の検証は一次方程式を対象とし、本教材の物理文字式への適用や教育効果を直接保証しない。
+
+### wwc-algebra-2015
+
+What Works Clearinghouse (2015; revised January 2019). *Teaching Strategies for Improving Algebra Knowledge in Middle and High School Students*. NCEE 2015-4010. U.S. Department of Education, Institute of Education Sciences. [公式指導ガイド](https://ies.ed.gov/ncee/wwc/PracticeGuide/20) / [関連ツールキット](https://ies.ed.gov/ncee/rel/algebra-middle-and-high-school/)
+
+**研究・資料内容：** 中高の代数教育に関する研究に基づく実践ガイド（査読研究論文そのものではない）。解法例の分析、数式構造の活用、複数の方略から意識的に選ぶ指導を推奨。第3推奨の根拠水準はmoderate evidence。関連ツールキットでは数学的妥当性・効率性・問題への適合性を比較基準に挙げている。
+
+**教材への示唆：** 次の一手の数学的妥当性と有利さを区別し、目的・条件に照らして方略を選択する。唯一の手順や最小手数を強制しない。
+
+### ruede-2026
+
+Rüede, C., Küttel, M., Mok, S. Y., & Staub, F. C. (2026). Tasks as mediators for advancing strategy flexibility in equation solving. *Mathematics Education Research Journal*. Online publication, 6 July 2026. [DOI・全文](https://doi.org/10.1007/s13394-026-00589-w)
+
+**研究内容：** 教員研修と授業実践を対象に、複数解法の比較例（worked example pairs）および効率的な解法を計画・評価させるメタ認知的練習問題と、生徒の方略柔軟性等の学習成果との関係を分析。ランダム化された実施研究の媒介分析では仮説は部分的に支持され、課題の種類や授業での議論を支援する研修の条件により結果が異なった。
+
+**教材への示唆：** 次の一手の選択だけでなく、実際の式変形と別経路の比較、負担の差の説明、指示を減らした練習を組み合わせる。授業実践の知見をそのまま自主利用CBDの効果とみなさず、教材固有の効果を検証する。
+
 ## 4. メタ認知・自己点検・転移（全系列）
 
 ### warren-2010
