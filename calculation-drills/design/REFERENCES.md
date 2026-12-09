@@ -10,7 +10,7 @@
 
 Hofmann, J., Klein, P., Müller, A., & Neuhaus, J. (2026). Supporting sensemaking of physics equations: An intervention study in undergraduate courses. *Physical Review Physics Education Research*, 22, 010144. [DOI](https://doi.org/10.1103/mb7q-kf2s)
 
-**研究内容：** 大学初年次の電磁気学で、導出した式を次元、特殊ケース、極限、変数間の依存関係から評価する課題を演習・宿題に組み込んだ介入研究（67名）。次元解析・特殊ケースの評価能力の改善を報告する一方、すべての評価方法で同等の改善が得られたわけではない。
+**研究内容：** 大学初年次の電磁気学で、導出した式を次元、特殊ケース、極限、変数間の依存関係から評価する課題を演習・宿題に組み込んだ介入研究（67名）。準実験的な2群の事前・事後比較で、次元解析（d=0.67）・特殊ケース（d=0.50）の成績に有意な改善を報告した。変数間の依存関係では介入群に有利な傾向にとどまり、極限の評価では介入による効果は確認されなかった。
 
 **教材への示唆：** DIMを明示的に練習し、通常の文字式問題にも自己点検を組み込む。次元確認と他の評価方法を区別する。対象は大学生であり、高校・高専低学年の力学への適用は別途検証する。
 
@@ -24,7 +24,7 @@ Redish, E. F. (2021). Using Math in Physics: 1. Dimensional Analysis. *The Physi
 
 ### petersson-2026
 
-Petersson, J., Lepellere, M. A., & Lopez-Conde, R. (2026). Dimensional analysis: reasoning with units of measurement as a tool for improved problem-solving competency. *International Journal of Mathematical Education in Science and Technology* (online publication, 28 January 2026). [DOI](https://doi.org/10.1080/0020739X.2025.2590521)
+Petersson, J., Lepellere, M. A., & Lopez-Conde, R. (2026). Dimensional analysis: reasoning with units of measurement as a tool for improved problem-solving competency. *International Journal of Mathematical Education in Science and Technology* (online publication, 28 January 2026). [DOI](https://doi.org/10.1080/0020739X.2025.2590521) / [大学リポジトリ（全文への導線）](https://hdl.handle.net/11390/1322329)
 
 **研究内容：** 中等教育の数学における単位に基づく推論（unit symmetry 等）を、問題解決能力の育成という観点から研究する。次元解析の教育的な扱いとその評価を論じる。
 
@@ -90,7 +90,7 @@ Sijmkens, E., De Laet, T., & De Cock, M. (2026). Understanding and enhancing stu
 
 Zhang, Y., Zhang, L., Zhang, H., & Wu, X. (2025). Development of a Computerized Adaptive Assessment and Learning System for Mathematical Ability Based on Cognitive Diagnosis. *Journal of Intelligence*, 13(9), 114. [DOI](https://doi.org/10.3390/jintelligence13090114) / [全文（PMC）](https://pmc.ncbi.nlm.nih.gov/articles/PMC12470637/)
 
-**研究内容：** 高校数学を対象に、認知技能のモデル化、Q-matrix（問題と必要技能の対応行列）、診断問題、適応型評価・学習システムを構築した開発研究。
+**研究内容：** 高校数学を対象に、認知技能のモデル化、Q-matrix（問題と必要技能の対応行列）、診断問題、適応型評価・学習システムを構築した開発研究。ただし、論文の限界節によると、学習資源へのメタデータ付与は未整備で、診断結果に対応する学習資源の提供機能は未実現である。診断の妥当性検証は主に専門家判断に依存しており、実際の高校での大規模な効果検証が必要とされる。
 
 **教材への示唆：** 主技能・関連技能・前提技能・誤答候補を独立に記録し、複数の問題で苦手候補を絞る。Q-matrixを技能タグの形式化の候補とするが、現時点で特定の認知診断モデルやパラメータ推定法の採用を決めない。行列の妥当性も検証する。
 
