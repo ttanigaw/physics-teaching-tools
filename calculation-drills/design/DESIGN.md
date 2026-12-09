@@ -62,7 +62,7 @@
 - 学生用の題名や問題順で答えの方略が漏れないか確認する。
 - 工夫した解法が唯一の正解とは限らない。別の正当な効率的解法を許容する。
 
-同一問題に対する異なる解法の比較によって概念理解と手続き的柔軟性を支援する研究 [Rittle-Johnson & Star (2009)](REFERENCES.md#rittle-johnson-star-2009) および比較の時機・提示方法に関する総括 [Durkin et al. (2017)](REFERENCES.md#durkin-star-rittle-johnson-2017) を参考にする。比較解法は自力発見の機会を失わない段階で提示し、本教材の発見型アプローチの効果は独立に検証する。
+同一問題に対する異なる解法の比較によって概念理解と手続き的柔軟性を支援する研究 [Rittle-Johnson & Star (2009)](REFERENCES.md#rittle-johnson-star-2009) および比較の時機・提示方法に関する総括 [Durkin et al. (2017)](REFERENCES.md#durkin-star-rittle-johnson-2017) を参考にする。比較解法は自力発見の機会を失わない段階で提示し、本教材の発見型アプローチの効果は独立に検証する。複数方略を知り効率を判断する能力と、自発的に選択・実行する能力は区別する（[Xu et al. (2017)](REFERENCES.md#xu-2017)）。解法の妥当性・効率性・問題への適合性を比較する指導の参考として [WWC (2015)](REFERENCES.md#wwc-algebra-2015)、比較例とメタ認知的練習課題に関する研究として [Rüede et al. (2026)](REFERENCES.md#ruede-2026) を参照する。これらを物理の文字式に応用する [「式変形、次の一手」](NEXT_MOVE_IN_EQUATION_TRANSFORMATION.md) は将来構想であり、採否・実装は未決定。
 
 ### 工夫による計算負担軽減を確認する
 
