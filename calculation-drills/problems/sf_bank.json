@@ -1865,7 +1865,7 @@
       "diagnostic_pair_id": null,
       "question": {
         "kind": "calculation",
-        "statement": "長さ0.40 mの棒を正確に3本つないだ長さ 3 × 0.40 の計算結果を記録してください。",
+        "statement": "長さ0.24 mの棒を正確に3本つないだ長さ 3 × 0.24 の計算結果を記録してください。",
         "operator": "×",
         "operands": [
           {
@@ -1873,16 +1873,16 @@
             "exact": true
           },
           {
-            "text": "0.40",
+            "text": "0.24",
             "exact": false
           }
         ]
       },
       "answer": {
         "type": "formatted_number",
-        "display": "1.2",
+        "display": "0.72",
         "significant_digits": 2,
-        "least_place_exponent": -1
+        "least_place_exponent": -2
       },
       "diagnostic": {
         "misconception_tags": [
@@ -1896,7 +1896,7 @@
       "explanation": {
         "rule": "乗除算では測定値の有効数字の少ない方に合わせます。",
         "insight": "個数は正確な数なので、掛け算の有効数字を制限しません。",
-        "real_world_context": "長さ0.40 mの棒を正確に3本つないだ長さ",
+        "real_world_context": "長さ0.24 mの棒を正確に3本つないだ長さ",
         "measurement_assumption": "測定値は記録された表示桁まで適切に書かれているものと仮定。実際の不確かさは表示桁だけでは決まらない。"
       },
       "status": "draft"
