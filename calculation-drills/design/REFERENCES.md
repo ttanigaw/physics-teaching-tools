@@ -144,10 +144,44 @@ Sailer, M., & Homner, L. (2020). The Gamification of Learning: a Meta-analysis. 
 
 **教材への示唆：** 利用頻度や楽しさと技能の習得・転移を区別して評価する。経験値、称号、苦手克服の可視化等は教育目標に結びつけ、過度な継続誘導や順位競争は避ける。本教材固有の報酬設計の効果は実証されていない。
 
-## 7. 本教材における検証課題
+## 7. 数の乗法的構造・整除性・因数認識（N）
+
+### zazkis-campbell-1996
+
+Zazkis, R., & Campbell, S. (1996). Divisibility and Multiplicative Structure of Natural Numbers: Preservice Teachers' Understanding. *Journal for Research in Mathematics Education*, 27(5), 540–563. [DOI](https://doi.org/10.2307/749847) / [ERIC](https://eric.ed.gov/?id=EJ534787)
+
+**研究内容：** 教員養成課程の学生への面接を通じ、整除性と乗除算、素数・合成数、因数分解の概念的なつながりを分析。概念理解がある場合でも既習手続きに依存しがちなことを指摘する。
+
+**教材への示唆：** N1〜N6では因数・倍数・素因数の関係を理解し、N7では目的に適する分解を使う。手続きを再現できることと自発的活用を区別する。教員養成課程の研究であり、高校生への介入効果を直接検証したものではない。
+
+### cambridge-maths-2022-factors
+
+Cambridge Mathematics (2022). Factors, multiples and prime numbers. *Espresso*, issue 43 (July 2022; Web掲載1 August 2022). [研究紹介](https://www.cambridgemaths.org/for-teachers-and-practitioners/espresso/view/factors-multiples-and-prime-numbers/)
+
+**資料内容：** 因数・倍数・素数に関する研究知見を教育実践向けに整理した資料（個別の査読研究論文ではない）。数を分解して乗法的構造を調べ、素因数を単独・組合せとして捉える活動を紹介する。
+
+**教材への示唆：** N3/N4/N7で一つの数の複数の等価な積表示を比較する。素因数の知識と因数の組合せの柔軟な活用を結ぶ。一般的な設計上の示唆であり、本教材の効果の証明ではない。
+
+### kim-lee-lee-2025
+
+Kim, J., Lee, J. H., & Lee, S. J. (2025). The disconnect between procedural performance and conceptual understanding: An analysis of strategies and errors in middle school students’ prime factorization. *Journal of Korean Mathematics Education*, 64(4), 595–619. [DOI](https://doi.org/10.63311/mathedu.25.6449) / [KCI書誌・抄録](https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003274797)
+
+**研究内容：** 中学1・2年生1,750名の課題への回答を分析。素因数分解の手続きができても指数表記や課題の目的の理解に問題が残る例があり、後続課題に分解結果を利用した割合は6.9%と報告される。学習から1年後の学年では手続きの流暢さと概念の連結・活用に異なる傾向が見られた。
+
+**教材への示唆：** N4の完全な素因数分解とN7・A1/A2/A4/R1での自発的活用を独立に扱い、分解の有用性を体験する課題と転移課題を組み合わせる。数値は当該研究の課題に関するもので、一般の高校生の割合ではない。抄録に基づく整理で、本文・課題の詳細は今後精読する。
+
+### tortorelli-et-al-2026
+
+Tortorelli, L., Tortoriello, F. S., & Veronesi, I. (2026). Enhancing Mental Calculation Through Game-Based Learning: Evidence from a Study on Divisibility in Primary Education. *Education Sciences*, 16(6), 904. [DOI・全文](https://doi.org/10.3390/educsci16060904)
+
+**研究内容：** 小学5年生104名を対象に、整除性を活用するボードゲームMentematiko MCと通常指導を比較。単純な正答率・速度では両群の改善は概ね同程度だったが、面接で柔軟な暗算方略の使用を確認して区別した分析ではゲーム群の利点を報告する。ゲーム中の説明・議論や教員の支援を伴う。
+
+**教材への示唆：** 整除性・因数認識を実際の計算方略につなげ、正答のみから柔軟な方略を使ったと断定しない。自主利用のスマホCBDは介入条件が異なるため、同じ効果が生じるとは限らない。速度競争やボードゲームの導入を必須にしない。
+
+## 8. 本教材における検証課題
 
 優先的な精読候補は [Hofmann et al. (2026)](#hofmann-2026)、[Warren (2010)](#warren-2010)、[伊多波 (2020)](#itaba-2020)、[Rittle-Johnson & Star (2009)](#rittle-johnson-star-2009)、[Zhang et al. (2025)](#zhang-2025)。
 
 比較・検証すべき観点は、自発的な解法選択、正答確認前の自己修正、指示なしの次元点検、未経験の問題への転移、時間を置いた定着、習得までに必要な問題数。正答率・利用回数だけを効果の指標としない。研究目的のデータ取得は通常利用と切り離し、研究倫理・同意・データ管理を別途設計する。通常利用の自主利用・成績不使用・学校による個人履歴非保有方針は維持する。
 
-検索語：procedural flexibility, symbol sense, mathematical sensemaking, significant figures education, dimensional analysis education, self-monitoring, evaluation strategies, metacognition, transfer of learning, cognitive diagnostic assessment, Q-matrix, knowledge space theory, adaptive learning, intelligent tutoring systems, gamification, self-regulated learning.
+検索語：number sense, multiplicative structure, divisibility, prime factorization, procedural flexibility, symbol sense, mathematical sensemaking, significant figures education, dimensional analysis education, self-monitoring, evaluation strategies, metacognition, transfer of learning, cognitive diagnostic assessment, Q-matrix, knowledge space theory, adaptive learning, intelligent tutoring systems, gamification, self-regulated learning.
