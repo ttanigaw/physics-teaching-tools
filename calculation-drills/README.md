@@ -87,6 +87,7 @@ Nは**数の乗法的な構造への気づきと活用**、A・B・C・Rは主�
 |---|---|---|
 | 計算順序の工夫（A2） | [設計](design/A2_MULTIPLICATION_ORDER.md)／[問題バンク](problems/README.md) | [印刷用教材](printable/README.md) |
 | 共通因子をくくる計算（A4） | [設計](design/A4_COMMON_FACTOR.md)／[問題バンク](problems/README_A4.md) | [印刷用教材](printable/A4_README.md) |
+| 文字式の整理（B1・B2） | [同類項](problems/B1_PROBLEM_BANK_DRAFT.md)／[共通因子](problems/B2_PROBLEM_BANK_DRAFT.md) | 問題バンク案 |
 | 有効数字（SF） | [技能・CBD設計](design/SIGNIFICANT_FIGURES.md)／[初期問題バンク](problems/README_SF.md) | CBDは構想・設計段階 |
 | 次元解析（DIM） | [技能設計](design/DIMENSIONAL_ANALYSIS.md) | 紙・CBDの設計 |
 | 数の構造認識（N） | [技能設計](design/NUMBER_STRUCTURE.md) | 診断・補習教材の設計 |
