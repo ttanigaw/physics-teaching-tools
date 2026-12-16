@@ -41,10 +41,10 @@
 |---|---|---|---|---|
 | TR-Q-01 | $\frac{\sin \theta}{\cos \theta}$ | $\tan \theta$ | $\cos \theta\ne0$ | 基本形。分母が非零。 |
 | TR-Q-02 | $\frac{\sin \alpha}{\cos \alpha}$ | $\tan \alpha$ | $\cos \alpha\ne0$ | 文字が変わっても同じ関係。 |
-| TR-Q-03 | $\frac{\sin 2\,\theta}{\cos 2\,\theta}$ | $\tan 2\,\theta$ | $\cos 2\,\theta\ne0$ | 引数全体が同じであることを確認する。 |
-| TR-Q-04 | $\frac{3\,\sin \theta}{\cos \theta}$ | $3\,\tan \theta$ | $\cos \theta\ne0$ | 係数3を残して商をまとめる。 |
-| TR-Q-05 | $\frac{\sin \beta}{2\,\cos \beta}$ | $\frac{\tan \beta}{2}$ | $\cos \beta\ne0$ | 分母の係数2を残す。 |
-| TR-Q-06 | $\frac{-\sin 3\,\theta}{\cos 3\,\theta}$ | $-\tan 3\,\theta$ | $\cos 3\,\theta\ne0$ | 負号を保持する。 |
+| TR-Q-03 | $\frac{\sin(2\theta)}{\cos(2\theta)}$ | $\tan(2\theta)$ | $\cos(2\theta)\ne0$ | 引数全体が同じであることを確認する。 |
+| TR-Q-04 | $\frac{3 \sin \theta}{\cos \theta}$ | $3 \tan \theta$ | $\cos \theta\ne0$ | 係数3を残して商をまとめる。 |
+| TR-Q-05 | $\frac{\sin \beta}{2 \cos \beta}$ | $\frac{\tan \beta}{2}$ | $\cos \beta\ne0$ | 分母の係数2を残す。 |
+| TR-Q-06 | $\frac{-\sin(3\theta)}{\cos(3\theta)}$ | $-\tan(3\theta)$ | $\cos(3\theta)\ne0$ | 負号を保持する。 |
 
 <a id="tr-p"></a>
 
@@ -56,12 +56,12 @@
 
 | 仮ID | 問題式 | 代表解・変形後の形 | 条件（実数） | 解説・ねらい |
 |---|---|---|---|---|
-| TR-P-01 | $\tan \theta\,\cos \theta$ | $\sin \theta$ | $\cos \theta\ne0$ | 正接を商に戻せば約分できる。 |
-| TR-P-02 | $\cos \alpha\,\tan \alpha$ | $\sin \alpha$ | $\cos \alpha\ne0$ | 積の順序を変えて出題する。 |
-| TR-P-03 | $4\,\cos \beta\,\tan \beta$ | $4\,\sin \beta$ | $\cos \beta\ne0$ | 係数を残す。 |
+| TR-P-01 | $\tan \theta \cos \theta$ | $\sin \theta$ | $\cos \theta\ne0$ | 正接を商に戻せば約分できる。 |
+| TR-P-02 | $\cos \alpha \tan \alpha$ | $\sin \alpha$ | $\cos \alpha\ne0$ | 積の順序を変えて出題する。 |
+| TR-P-03 | $4 \cos \beta \tan \beta$ | $4 \sin \beta$ | $\cos \beta\ne0$ | 係数を残す。 |
 | TR-P-04 | $\frac{\sin \theta}{\tan \theta}$ | $\cos \theta$ | $\sin \theta\ne0$、$\cos \theta\ne0$ | 正接を分母に持つ元の式は正弦・余弦ともに非零。 |
 | TR-P-05 | $\frac{\tan \alpha}{\sin \alpha}$ | $\frac{1}{\cos \alpha}$ | $\sin \alpha\ne0$、$\cos \alpha\ne0$ | 逆数の形まで整理する。 |
-| TR-P-06 | $\tan^{2} \theta\,\cos^{2} \theta$ | $\sin^{2} \theta$ | $\cos \theta\ne0$ | 平方された積にも同じ関係を使う。 |
+| TR-P-06 | $\tan^{2} \theta \cos^{2} \theta$ | $\sin^{2} \theta$ | $\cos \theta\ne0$ | 平方された積にも同じ関係を使う。 |
 
 <a id="tr-s"></a>
 
@@ -75,7 +75,7 @@
 |---|---|---|---|---|
 | TR-S-01 | $\sin^{2} \theta+\cos^{2} \theta$ | $1$ | — | 基本形。 |
 | TR-S-02 | $\cos^{2} \alpha+\sin^{2} \alpha$ | $1$ | — | 順序が逆でも成立。 |
-| TR-S-03 | $\sin^{2} 2\,\theta+\cos^{2} 2\,\theta$ | $1$ | — | 同じ引数2θを一まとまりと見る。 |
+| TR-S-03 | $\sin^{2}(2\theta)+\cos^{2}(2\theta)$ | $1$ | — | 同じ引数2θを一まとまりと見る。 |
 | TR-S-04 | $\sin^{2} \theta+7+\cos^{2} \theta$ | $8$ | — | 離れた項から平方和を見つける。 |
 | TR-S-05 | $9-\left(\cos^{2} \beta+\sin^{2} \beta\right)$ | $8$ | — | 括弧の中を先に整理する。 |
 | TR-S-06 | $\sin^{2} \theta+\cos^{2} \theta+\sin^{2} \alpha+\cos^{2} \alpha$ | $2$ | — | 引数ごとに2組を見つける。 |
@@ -93,7 +93,7 @@
 | TR-D-01 | $1-\sin^{2} \theta$ | $\cos^{2} \theta$ | — | 平方和の関係を差に使う。 |
 | TR-D-02 | $1-\cos^{2} \alpha$ | $\sin^{2} \alpha$ | — | 正弦と余弦を入れ替える。 |
 | TR-D-03 | $\sin^{2} \beta-1$ | $-\cos^{2} \beta$ | — | 負号を落とさない。 |
-| TR-D-04 | $\cos^{2} 2\,\theta-1$ | $-\sin^{2} 2\,\theta$ | — | 引数と負号を同時に確認する。 |
+| TR-D-04 | $\cos^{2}(2\theta)-1$ | $-\sin^{2}(2\theta)$ | — | 引数と負号を同時に確認する。 |
 | TR-D-05 | $1+\tan^{2} \theta$ | $\frac{1}{\cos^{2} \theta}$ | $\cos \theta\ne0$ | 後で逆数を取る場合などに便利な形。 |
 | TR-D-06 | $\frac{1}{\cos^{2} \alpha}-1$ | $\tan^{2} \alpha$ | $\cos \alpha\ne0$ | 同じ恒等式を逆向きに利用する。 |
 
@@ -107,12 +107,12 @@
 
 | 仮ID | 問題式 | 代表解・変形後の形 | 条件（実数） | 解説・ねらい |
 |---|---|---|---|---|
-| TR-F-01 | $3\,\sin^{2} \theta+3\,\cos^{2} \theta$ | $3$ | — | 3をくくる。 |
-| TR-F-02 | $a^{2}\,\cos^{2} \theta+a^{2}\,\sin^{2} \theta$ | $a^{2}$ | — | 文字の平方を共通因子として扱う。 |
-| TR-F-03 | $5\,\cos^{2} \theta+2+5\,\sin^{2} \theta$ | $7$ | — | 離れた項を選び5をくくる。 |
-| TR-F-04 | $-4\,\sin^{2} \alpha-4\,\cos^{2} \alpha$ | $-4$ | — | 負の共通係数。 |
-| TR-F-05 | $2\,\sin^{2} \alpha+3\,\cos^{2} \beta+2\,\cos^{2} \alpha+7$ | $9+3\,\cos^{2} \beta$ | — | 異なる引数βの項は残す。 |
-| TR-F-06 | $5\,\sin^{2} \theta+3\,\cos^{2} \theta$ | $3+2\,\sin^{2} \theta$ | — | 5を3+2に分ける。5−2cos²θも同様に認める。 |
+| TR-F-01 | $3 \sin^{2} \theta+3 \cos^{2} \theta$ | $3$ | — | 3をくくる。 |
+| TR-F-02 | $a^{2} \cos^{2} \theta+a^{2} \sin^{2} \theta$ | $a^{2}$ | — | 文字の平方を共通因子として扱う。 |
+| TR-F-03 | $5 \cos^{2} \theta+2+5 \sin^{2} \theta$ | $7$ | — | 離れた項を選び5をくくる。 |
+| TR-F-04 | $-4 \sin^{2} \alpha-4 \cos^{2} \alpha$ | $-4$ | — | 負の共通係数。 |
+| TR-F-05 | $2 \sin^{2} \alpha+3 \cos^{2} \beta+2 \cos^{2} \alpha+7$ | $9+3 \cos^{2} \beta$ | — | 異なる引数βの項は残す。 |
+| TR-F-06 | $5 \sin^{2} \theta+3 \cos^{2} \theta$ | $3+2 \sin^{2} \theta$ | — | 5を3+2に分ける。5−2cos²θも同様に認める。 |
 
 <a id="tr-c"></a>
 
@@ -128,7 +128,7 @@
 | TR-C-02 | $\frac{1-\sin^{2} \alpha}{\cos \alpha}$ | $\cos \alpha$ | $\cos \alpha\ne0$ | 分子を余弦の平方にする。 |
 | TR-C-03 | $\frac{\sin^{2} \theta+\cos^{2} \theta}{a}$ | $\frac{1}{a}$ | $a\ne0$ | 分子を1にする。 |
 | TR-C-04 | $\frac{\sin^{2} \alpha+\cos^{2} \alpha}{\cos \alpha}$ | $\frac{1}{\cos \alpha}$ | $\cos \alpha\ne0$ | 分子の平方和を先に処理する。 |
-| TR-C-05 | $\frac{\sin^{2} \theta}{\sin \theta\,\cos \theta}$ | $\tan \theta$ | $\sin \theta\ne0$、$\cos \theta\ne0$ | 共通因子を除いてから商を正接にする。 |
+| TR-C-05 | $\frac{\sin^{2} \theta}{\sin \theta \cos \theta}$ | $\tan \theta$ | $\sin \theta\ne0$、$\cos \theta\ne0$ | 共通因子を除いてから商を正接にする。 |
 | TR-C-06 | $\frac{1}{1+\tan^{2} \beta}$ | $\cos^{2} \beta$ | $\cos \beta\ne0$ | 正接平方の関係から逆数を整理する。D-05既習が前提。 |
 
 <a id="tr-e"></a>
@@ -141,12 +141,12 @@
 
 | 仮ID | 問題式 | 代表解・変形後の形 | 条件（実数） | 解説・ねらい |
 |---|---|---|---|---|
-| TR-E-01 | $2\,\left(\sin \theta+\cos \theta\right)$ | $2\,\sin \theta+2\,\cos \theta$ | — | 基本的な分配。 |
-| TR-E-02 | $3\,\left(\sin \alpha-\cos \alpha\right)$ | $3\,\sin \alpha-3\,\cos \alpha$ | — | 減算項の符号。 |
+| TR-E-01 | $2 \left(\sin \theta+\cos \theta\right)$ | $2 \sin \theta+2 \cos \theta$ | — | 基本的な分配。 |
+| TR-E-02 | $3 \left(\sin \alpha-\cos \alpha\right)$ | $3 \sin \alpha-3 \cos \alpha$ | — | 減算項の符号。 |
 | TR-E-03 | $-\left(\sin \theta-\cos \theta\right)$ | $-\sin \theta+\cos \theta$ | — | 括弧全体の負号。 |
-| TR-E-04 | $a\,\left(\sin \theta+\cos \theta\right)$ | $a\,\sin \theta+a\,\cos \theta$ | — | 文字係数を各項に掛ける。 |
-| TR-E-05 | $\sin \theta\,\left(\sin \theta+\cos \theta\right)$ | $\sin^{2} \theta+\sin \theta\,\cos \theta$ | — | 関数全体を一つの因子として扱う。 |
-| TR-E-06 | $-2\,\left(1-\cos^{2} \beta\right)$ | $-2+2\,\cos^{2} \beta$ | — | 負の係数。平方和の利用が目的なら−2sin²βの方が簡潔。 |
+| TR-E-04 | $a \left(\sin \theta+\cos \theta\right)$ | $a \sin \theta+a \cos \theta$ | — | 文字係数を各項に掛ける。 |
+| TR-E-05 | $\sin \theta \left(\sin \theta+\cos \theta\right)$ | $\sin^{2} \theta+\sin \theta \cos \theta$ | — | 関数全体を一つの因子として扱う。 |
+| TR-E-06 | $-2 \left(1-\cos^{2} \beta\right)$ | $-2+2 \cos^{2} \beta$ | — | 負の係数。平方和の利用が目的なら−2sin²βの方が簡潔。 |
 
 <a id="tr-h"></a>
 
@@ -158,12 +158,12 @@
 
 | 仮ID | 問題式 | 代表解・変形後の形 | 条件（実数） | 解説・ねらい |
 |---|---|---|---|---|
-| TR-H-01 | $\left(\sin \theta+\cos \theta\right)^{2}$ | $\sin^{2} \theta+2\,\sin \theta\,\cos \theta+\cos^{2} \theta$ | — | 交差項を忘れない。さらに1+2sinθcosθ。 |
-| TR-H-02 | $\left(\sin \alpha-\cos \alpha\right)^{2}$ | $\sin^{2} \alpha-2\,\sin \alpha\,\cos \alpha+\cos^{2} \alpha$ | — | 交差項は負。さらに1−2sinαcosα。 |
-| TR-H-03 | $\left(\sin \theta+\cos \theta\right)\,\left(\sin \theta-\cos \theta\right)$ | $\sin^{2} \theta-\cos^{2} \theta$ | — | 交差項が相殺する。 |
-| TR-H-04 | $\left(1+\sin \theta\right)^{2}$ | $1+2\,\sin \theta+\sin^{2} \theta$ | — | 定数を含む二乗。 |
-| TR-H-05 | $\left(1-\cos \alpha\right)\,\left(1+\cos \alpha\right)$ | $1-\cos^{2} \alpha$ | — | 平方差。さらにsin²αにできる。 |
-| TR-H-06 | $\left(2\,\sin \theta+\cos \theta\right)^{2}$ | $4\,\sin^{2} \theta+4\,\sin \theta\,\cos \theta+\cos^{2} \theta$ | — | 係数の平方と交差項を区別する。 |
+| TR-H-01 | $\left(\sin \theta+\cos \theta\right)^{2}$ | $\sin^{2} \theta+2 \sin \theta \cos \theta+\cos^{2} \theta$ | — | 交差項を忘れない。さらに1+2sinθcosθ。 |
+| TR-H-02 | $\left(\sin \alpha-\cos \alpha\right)^{2}$ | $\sin^{2} \alpha-2 \sin \alpha \cos \alpha+\cos^{2} \alpha$ | — | 交差項は負。さらに1−2sinαcosα。 |
+| TR-H-03 | $\left(\sin \theta+\cos \theta\right) \left(\sin \theta-\cos \theta\right)$ | $\sin^{2} \theta-\cos^{2} \theta$ | — | 交差項が相殺する。 |
+| TR-H-04 | $\left(1+\sin \theta\right)^{2}$ | $1+2 \sin \theta+\sin^{2} \theta$ | — | 定数を含む二乗。 |
+| TR-H-05 | $\left(1-\cos \alpha\right) \left(1+\cos \alpha\right)$ | $1-\cos^{2} \alpha$ | — | 平方差。さらにsin²αにできる。 |
+| TR-H-06 | $\left(2 \sin \theta+\cos \theta\right)^{2}$ | $4 \sin^{2} \theta+4 \sin \theta \cos \theta+\cos^{2} \theta$ | — | 係数の平方と交差項を区別する。 |
 
 <a id="tr-j"></a>
 
@@ -175,12 +175,12 @@
 
 | 仮ID | 問題式 | 代表解・変形後の形 | 条件（実数） | 解説・ねらい |
 |---|---|---|---|---|
-| TR-J-01 | $2\,\sin \theta\,\cos \theta$ | $\sin 2\,\theta$ | — | 正弦の倍角。 |
-| TR-J-02 | $\cos^{2} \alpha-\sin^{2} \alpha$ | $\cos 2\,\alpha$ | — | 余弦の倍角・平方差。 |
-| TR-J-03 | $1-2\,\sin^{2} \theta$ | $\cos 2\,\theta$ | — | 平方和で導かれる別の形。 |
-| TR-J-04 | $2\,\cos^{2} \beta-1$ | $\cos 2\,\beta$ | — | 余弦平方からの倍角。 |
-| TR-J-05 | $\sin 2\,\alpha$ | $2\,\sin \alpha\,\cos \alpha$ | — | 積で表すことが目的の場合。 |
-| TR-J-06 | $\cos 2\,\theta$ | $1-2\,\sin^{2} \theta$ | — | 正弦のみで表すことが目的。余弦のみなら2cos²θ−1。 |
+| TR-J-01 | $2 \sin \theta \cos \theta$ | $\sin(2\theta)$ | — | 正弦の倍角。 |
+| TR-J-02 | $\cos^{2} \alpha-\sin^{2} \alpha$ | $\cos(2\alpha)$ | — | 余弦の倍角・平方差。 |
+| TR-J-03 | $1-2 \sin^{2} \theta$ | $\cos(2\theta)$ | — | 平方和で導かれる別の形。 |
+| TR-J-04 | $2 \cos^{2} \beta-1$ | $\cos(2\beta)$ | — | 余弦平方からの倍角。 |
+| TR-J-05 | $\sin(2\alpha)$ | $2 \sin \alpha \cos \alpha$ | — | 積で表すことが目的の場合。 |
+| TR-J-06 | $\cos(2\theta)$ | $1-2 \sin^{2} \theta$ | — | 正弦のみで表すことが目的。余弦のみなら2cos²θ−1。 |
 
 <a id="tr-k"></a>
 
@@ -192,12 +192,12 @@
 
 | 仮ID | 問題式 | 代表解・変形後の形 | 条件（実数） | 解説・ねらい |
 |---|---|---|---|---|
-| TR-K-01 | $\sin\left(\alpha+\beta\right)$ | $\sin \alpha\,\cos \beta+\cos \alpha\,\sin \beta$ | — | 正弦・和。 |
-| TR-K-02 | $\sin\left(\alpha-\beta\right)$ | $\sin \alpha\,\cos \beta-\cos \alpha\,\sin \beta$ | — | 正弦・差。 |
-| TR-K-03 | $\cos\left(\alpha+\beta\right)$ | $\cos \alpha\,\cos \beta-\sin \alpha\,\sin \beta$ | — | 余弦・和は積の差。 |
-| TR-K-04 | $\cos\left(\alpha-\beta\right)$ | $\cos \alpha\,\cos \beta+\sin \alpha\,\sin \beta$ | — | 余弦・差は積の和。 |
-| TR-K-05 | $\sin \theta\,\cos \alpha+\cos \theta\,\sin \alpha$ | $\sin\left(\theta+\alpha\right)$ | — | 加法定理を逆向きに使う。 |
-| TR-K-06 | $\cos \theta\,\cos \beta+\sin \theta\,\sin \beta$ | $\cos\left(\theta-\beta\right)$ | — | 余弦の差の公式を逆向きに使う。 |
+| TR-K-01 | $\sin\left(\alpha+\beta\right)$ | $\sin \alpha \cos \beta+\cos \alpha \sin \beta$ | — | 正弦・和。 |
+| TR-K-02 | $\sin\left(\alpha-\beta\right)$ | $\sin \alpha \cos \beta-\cos \alpha \sin \beta$ | — | 正弦・差。 |
+| TR-K-03 | $\cos\left(\alpha+\beta\right)$ | $\cos \alpha \cos \beta-\sin \alpha \sin \beta$ | — | 余弦・和は積の差。 |
+| TR-K-04 | $\cos\left(\alpha-\beta\right)$ | $\cos \alpha \cos \beta+\sin \alpha \sin \beta$ | — | 余弦・差は積の和。 |
+| TR-K-05 | $\sin \theta \cos \alpha+\cos \theta \sin \alpha$ | $\sin\left(\theta+\alpha\right)$ | — | 加法定理を逆向きに使う。 |
+| TR-K-06 | $\cos \theta \cos \beta+\sin \theta \sin \beta$ | $\cos\left(\theta-\beta\right)$ | — | 余弦の差の公式を逆向きに使う。 |
 
 <a id="tr-m"></a>
 
@@ -211,12 +211,12 @@
 |---|---|---|---|---|
 | TR-M-01 | $\sin^{2} \alpha+\cos^{2} \beta$ | $\sin^{2} \alpha+\cos^{2} \beta$ | — | αとβは独立。平方和として1にまとめない。対象の基本恒等式ではそのままでよい。 |
 | TR-M-02 | $\sin \theta+\cos \theta$ | $\sin \theta+\cos \theta$ | — | 二乗されていない。対象の基本恒等式ではそのままでよい（発展の合成は別）。 |
-| TR-M-03 | $\sin^{2} \theta+\sin^{2} \theta$ | $2\,\sin^{2} \theta$ | — | 平方和の公式ではなく同類項をまとめる。 |
+| TR-M-03 | $\sin^{2} \theta+\sin^{2} \theta$ | $2 \sin^{2} \theta$ | — | 平方和の公式ではなく同類項をまとめる。 |
 | TR-M-04 | $\sqrt{\sin^{2} \theta}$ | $\lvert \sin \theta\rvert$ | — | θは任意の実数。絶対値が必要（R系列）。 |
-| TR-M-05 | $\left(a+b\right)\,\sin \theta$ | $\left(a+b\right)\,\sin \theta$ | $a+b\ne0$ | この後a+bで割ると伝える。展開せず積の形を保てばsinθに約分できる。 |
-| TR-M-06 | $\sqrt{12^{2}\,\sin^{2} 37^\circ+12^{2}\,\cos^{2} 37^\circ}$ | $12$ | — | 値を求める。三角関数の数値計算や途中の丸めを避けられる。 |
-| TR-M-07 | $\sqrt{\left(v\,\cos \theta\right)^{2}+\left(v\,\sin \theta\right)^{2}}$ | $v$ | $v\geq0$ | 速度成分v cosθ、v sinθから速さを求める（v≥0）。 |
-| TR-M-08 | $\frac{F\,\sin \theta}{F\,\cos \theta}$ | $\tan \theta$ | $F\ne0$、$\cos \theta\ne0$ | 力の成分Fy=F sinθ、Fx=F cosθの比Fy/Fxを求める。 |
+| TR-M-05 | $\left(a+b\right) \sin \theta$ | $\left(a+b\right) \sin \theta$ | $a+b\ne0$ | この後a+bで割ると伝える。展開せず積の形を保てばsinθに約分できる。 |
+| TR-M-06 | $\sqrt{12^{2} \sin^{2} 37^\circ+12^{2} \cos^{2} 37^\circ}$ | $12$ | — | 値を求める。三角関数の数値計算や途中の丸めを避けられる。 |
+| TR-M-07 | $\sqrt{\left(v \cos \theta\right)^{2}+\left(v \sin \theta\right)^{2}}$ | $v$ | $v\geq0$ | 速度成分v cosθ、v sinθから速さを求める（v≥0）。 |
+| TR-M-08 | $\frac{F \sin \theta}{F \cos \theta}$ | $\tan \theta$ | $F\ne0$、$\cos \theta\ne0$ | 力の成分Fy=F sinθ、Fx=F cosθの比Fy/Fxを求める。 |
 
 ## CBDでの試作候補
 
