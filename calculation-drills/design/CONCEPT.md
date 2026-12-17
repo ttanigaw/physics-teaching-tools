@@ -71,7 +71,8 @@
 | 関連文書 | 担う役割 |
 |---|---|
 | [SKILLS](SKILLS.md) | 技能の体系・分類・関連技能 |
-| [DESIGN](DESIGN.md) | 共通の教材・問題・学習経路・実装の設計仕様 |
+| [DESIGN](DESIGN.md) | 共通の教材・問題資産・学習経路の設計仕様 |
+| [CBD_APP](CBD_APP.md) | CBD・アプリの仕様と検討 |
 | [ASSESSMENT](ASSESSMENT.md) | 自己点検、評価・診断、習得判定 |
 | [ROADMAP](ROADMAP.md) | 開発の優先順位・進捗・公開計画 |
 | [REFERENCES](REFERENCES.md) | 関連研究と教材設計への示唆 |

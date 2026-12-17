@@ -39,7 +39,7 @@
 
 **利用は自主的なものとし、学校の成績評価には使用しません。** 個人別学習記録は本人のための情報とし、学校・教員が取得・保有する機能は設けません。
 
-将来のCBDはアカウント不要・本人の端末内での記録管理を基本とする構想です。まだ実装済みではありません。共通仕様は [DESIGN](design/DESIGN.md#7-教材形態cbdの共通設計) を参照してください。
+将来のCBDはアカウント不要・本人の端末内での記録管理を基本とする構想です。まだ実装済みではありません。アプリの仕様・構想は [CBD_APP](design/CBD_APP.md) を参照してください。
 
 ## 設計文書の案内
 
@@ -47,7 +47,8 @@
 |---|---|
 | **[CONCEPT](design/CONCEPT.md)** | 教育理念・到達目標（設計全体の判断基準） |
 | [SKILLS](design/SKILLS.md) | 技能の体系・分類 |
-| [DESIGN](design/DESIGN.md) | 教材・問題・学習経路・実装の共通設計 |
+| [DESIGN](design/DESIGN.md) | 教材・問題資産・学習経路の共通設計 |
+| [CBD_APP](design/CBD_APP.md) | CBD・アプリの機能・操作・技術・学習記録 |
 | [ASSESSMENT](design/ASSESSMENT.md) | 評価・診断・習得判定 |
 | [ROADMAP](design/ROADMAP.md) | 開発の優先順位・進捗・公開計画 |
 | [REFERENCES](design/REFERENCES.md) | 関連研究と教材への示唆 |
