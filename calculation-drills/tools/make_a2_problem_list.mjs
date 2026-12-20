@@ -1,6 +1,6 @@
 // Generate a human-readable, complete Markdown index from the canonical A2 bank.
 // Run from calculation-drills/: node tools/make_a2_problem_list.mjs
-import {readFileSync,writeFileSync} from "node:fs";
+import {readBank,writeList} from "./lib/bank_io.mjs";
 
 function buildList(bank) {
  const phaseLabels={foundation:"2数の基礎",discovery:"発見",transfer3:"3因子・転移",transfer4:"4因子・転移",decomposition:"分解",choice:"方略選択"};
@@ -64,7 +64,7 @@ function buildList(bank) {
  lines.push("---","","生成コマンド（`calculation-drills/` から実行）：`node tools/make_a2_problem_list.mjs`","","新規問題や分類コードを追加した場合、問題バンクの検証後に一覧を再生成してください。");
  return lines.join("\n")+"\n";
 }
-const bank=JSON.parse(readFileSync("problems/a2_bank.json","utf8"));
+const bank=readBank("A2");
 const markdown=buildList(bank);
-writeFileSync("problems/A2_ALL_PROBLEMS.md",markdown,"utf8");
+writeList("problems/A2_ALL_PROBLEMS.md",markdown);
 console.log("Wrote problems/A2_ALL_PROBLEMS.md:",bank.problems.length,"problems");

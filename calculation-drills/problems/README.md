@@ -1,4 +1,28 @@
-# A2 初期問題バンク
+# 問題バンク
+
+固定問題のデータと人間用一覧の関係・再生成方法を示す。
+
+| 技能 | 正本（JSON） | 人間用一覧 |
+|---|---|---|
+| A1 | [a1_bank.json](a1_bank.json) | [42問案](A1_PROBLEM_BANK_DRAFT.md) |
+| A2 | [a2_bank.json](a2_bank.json) | [全問題一覧](A2_ALL_PROBLEMS.md) |
+| A3 | [a3_bank.json](a3_bank.json) | [42問案](A3_PROBLEM_BANK_DRAFT.md) |
+| A4 | [a4_bank.json](a4_bank.json) | [全問題一覧](A4_ALL_PROBLEMS.md)・[詳細](README_A4.md) |
+| A5 | [a5_bank.json](a5_bank.json) | [42問案](A5_PROBLEM_BANK_DRAFT.md) |
+| SF | [sf_bank.json](sf_bank.json) | [説明](README_SF.md) |
+
+## A1・A3・A5 固定問題のデータ構造
+
+各バンクのJSONは版・更新日・状態・説明・問題配列を持つ。問題ごとの共通項目は `id`、`skill`、`status`、`diagnostic_axes`。以下も保持する。
+
+- `expression`：式の構造。数値リテラルは文字列、演算は配列（例：`["+", "7.8", "2.2"]`、`["frac", "74", "3"]`）。`neg` は負号、`group` は元の括弧、`mul` は積、`pow` は累乗。現在の数値式に限る小さな形式であり、他系列のデータ形式を強制しない。演算のまとまりが表示上必要な場合は括弧ノードを明示する。
+- `answer`：既約分数の整数 `numerator`・正の整数 `denominator`（整数なら1）、分母0の問題は `{"kind":"undefined"}`。現バンクでは整数をJSONの安全な整数範囲内で保持する。`answer_display` は小数での閲覧用表示が必要な場合に保持し、検算する。
+- `task_type`：初期設問の例（calculate／judge_transform／choose_cancellation）。固定の学習順ではない。`solution` は代表変形または正誤判定用の提示式。後者は `transform_valid` と理由、組選択問は `cancellation_positions`（1始まり、なしは空配列）を別に保持する。
+- `group`：人間用一覧のA〜Gの見出し。IDや学習順とは独立。`previous_id`：旧ID（移行対象のみ）。
+
+再生成：`node tools/make_a135_problem_list.mjs`（`calculation-drills/` から実行）。個別なら末尾に A1 / A3 / A5 を指定する。問題はJSONで修正し、解説・分類規則は `templates/` の対応するテンプレートで修正する。生成済みの一覧は直接編集しない。動的な出題・採点・授業試用はまだ実施していない。
+
+## A2 初期問題バンク
 
 - データ（正本）：[a2_bank.json](a2_bank.json)
 - **全287問の一覧（仮ID・数式・正答・出題区分・着目する組）：[A2_ALL_PROBLEMS.md](A2_ALL_PROBLEMS.md)**

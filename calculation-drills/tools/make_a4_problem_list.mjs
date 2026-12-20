@@ -1,4 +1,4 @@
-import {readFileSync,writeFileSync} from "node:fs";
+import {readBank,writeList} from "./lib/bank_io.mjs";
 function listEval(b){
  const phaseLabels={recognition:"2項・くくりの発見",reward:"2項・和のボーナス",bonus:"A4×A2の複合",subtraction2:"2項・差をくくる",partial3:"3項のうち2項",all3:"3項すべて・加算",all3_signed:"3項すべて・減算",hidden2:"H1・2項（2倍の共通因子）",hidden3_partial:"H1・3項中の2項",hidden3_all:"H1・3項すべて"};
  const lines=[
@@ -41,5 +41,5 @@ function listEval(b){
  }
  return lines.join("\n")+"\n";
 }
-const bank=JSON.parse(readFileSync("problems/a4_bank.json","utf8"));
-writeFileSync("problems/A4_ALL_PROBLEMS.md",listEval(bank),"utf8");
+const bank=readBank("A4");
+writeList("problems/A4_ALL_PROBLEMS.md",listEval(bank));
