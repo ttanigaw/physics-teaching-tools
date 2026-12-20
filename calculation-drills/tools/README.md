@@ -4,6 +4,7 @@
 
 | スクリプト | 入力・役割 | 出力・実行方法 |
 |---|---|---|
+| [make_a1_bank.mjs](make_a1_bank.mjs) | A1の入門問題の生成規則、既存の固定JSON | a1_bank.jsonに追記：`node tools/make_a1_bank.mjs` |
 | [make_a2_bank.mjs](make_a2_bank.mjs) | A2生成規則、作問・分類検証 | a2_bank.json：`node tools/make_a2_bank.mjs` |
 | [make_a4_bank.mjs](make_a4_bank.mjs) | A4生成規則、作問・分類検証 | a4_bank.json：`node tools/make_a4_bank.mjs` |
 | [make_a2_problem_list.mjs](make_a2_problem_list.mjs) | a2_bank.json、一覧に必要な検証 | A2_ALL_PROBLEMS.md：`node tools/make_a2_problem_list.mjs` |
@@ -22,3 +23,13 @@
 | [validate_additive_focus.mjs](lib/validate_additive_focus.mjs) | A3/A5の項数・位置・和差・相殺関係・表記・符号の検証 |
 
 個別教材の再生成・選択プランは [問題バンクREADME](../problems/README.md) および [各教材のREADME](../README.md) も参照する。この表は共通部品および主なバンク生成処理の入口であり、全ての個別教材スクリプトの網羅一覧ではない。既存処理を共通化した場合は、利用している技能の一覧や検証結果が意図せず変わっていないか確認する。
+
+
+## A1の入門問題を増やす
+
+```sh
+node tools/make_a1_bank.mjs
+node tools/make_a135_problem_list.mjs A1
+```
+
+作問スクリプトは [A1の生成規則](../problems/A1_PROBLEM_BANK_DRAFT.md#入門問題の生成規則と検証) に沿って、各規則の目標数まで [a1_bank.json](../problems/a1_bank.json) に追記する。同じ条件で再実行しても件数やIDは変わらない。`--group B --per-pattern 4` のように指定すると、B群の各規則を合計4問まで補う。候補が不足した場合や、IDの連番上限に達した場合は、ファイルを書き換える前に終了する。2行目で全問を検算し、GitHubで読むための一覧を再生成する。
