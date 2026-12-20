@@ -57,8 +57,11 @@
 
 | 領域 | 詳細設計・問題バンク | 教材・試作 |
 |---|---|---|
+| 積・商の約分（A1） | [問題バンク案](problems/A1_PROBLEM_BANK_DRAFT.md) | 問題バンク案 |
 | 計算順序の工夫（A2） | [設計](design/A2_MULTIPLICATION_ORDER.md)／[問題バンク](problems/README.md) | [印刷用教材](printable/README.md) |
+| 加減算の順序（A3） | [問題バンク案](problems/A3_PROBLEM_BANK_DRAFT.md) | 問題バンク案 |
 | 共通因子をくくる計算（A4） | [設計](design/A4_COMMON_FACTOR.md)／[問題バンク](problems/README_A4.md) | [印刷用教材](printable/A4_README.md) |
+| 項の相殺（A5） | [問題バンク案](problems/A5_PROBLEM_BANK_DRAFT.md) | 問題バンク案 |
 | 文字式の整理（B1・B2） | [同類項](problems/B1_PROBLEM_BANK_DRAFT.md)／[共通因子](problems/B2_PROBLEM_BANK_DRAFT.md) | 問題バンク案 |
 | 三角関数の式変形（分類検討中） | [設計](design/TRIGONOMETRIC_TRANSFORMATIONS.md)／[問題バンク案](problems/TRIGONOMETRIC_PROBLEM_BANK_DRAFT.md) | 紙・スマホ向けCBDの構想 |
 | 有効数字（SF） | [技能・CBD設計](design/SIGNIFICANT_FIGURES.md)／[初期問題バンク](problems/README_SF.md) | CBDは構想・設計段階 |
