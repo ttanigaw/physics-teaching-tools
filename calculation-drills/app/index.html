@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <title>式の圧縮パズル｜三角関数</title>
+  <link rel="stylesheet" href="./style.css">
+  <script type="module" src="./main.js"></script>
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <span class="brand"><span class="brand-mark" aria-hidden="true">∿</span> 計算ドリル</span>
+      <button id="motion" class="quiet motion" type="button" aria-pressed="true">
+        <span class="motion-dot" aria-hidden="true"></span> 演出 <span id="motion-state">オン</span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <div class="intro">
+      <p id="topic-label" class="eyebrow">三角関数の式変形</p>
+      <h1>式の圧縮パズル</h1>
+      <p>式を簡単にしよう。項を選んで、下の操作を試せます。</p>
+    </div>
+
+    <nav id="topics" aria-label="教材を選ぶ">
+      <button type="button" data-topic="numbers">数字</button>
+      <button type="button" data-topic="trig">三角関数</button>
+    </nav>
+    <nav id="puzzles" aria-label="問題を選ぶ"></nav>
+
+    <div class="workspace">
+      <section class="arena" aria-labelledby="arena-title">
+        <header class="arena-header">
+          <h2 id="arena-title">いまの式</h2>
+          <span id="selection-count">0 箇所を選択</span>
+        </header>
+        <div id="game-meter" class="game-meter" hidden>
+          <div class="game-counts">
+            <strong id="game-score"></strong>
+            <span id="game-combos"></span>
+          </div>
+          <p id="game-earned" aria-live="polite"></p>
+        </div>
+        <p id="guide" class="guide" hidden></p>
+        <div id="expression" class="expression" role="group" aria-label="操作する式" tabindex="-1"></div>
+        <p id="domain" class="domain" hidden></p>
+        <p id="feedback" class="feedback" role="status" aria-live="polite"></p>
+
+        <div class="controls">
+          <div id="standard-controls">
+            <div class="control-label">
+              <h3>操作を選ぶ</h3>
+              <button id="clear" class="quiet" type="button">選択を解除</button>
+            </div>
+            <div id="actions" class="action-list"></div>
+            <div class="check-row">
+              <button id="undo" class="quiet" type="button"><span aria-hidden="true">↶</span> 戻す</button>
+              <button id="reset" class="quiet" type="button">やり直す</button>
+              <button id="check" class="primary" type="button">この形で確認 <span aria-hidden="true">→</span></button>
+            </div>
+          </div>
+          <div id="divisor-entry" class="divisor-entry" role="group" aria-labelledby="divisor-label" tabindex="-1" hidden>
+            <div class="divisor-line">
+              <label id="divisor-label" for="divisor">共通因子</label>
+              <input id="divisor" type="text" inputmode="numeric" autocomplete="off" size="7">
+              <button id="clear-divisor" type="button">消去</button>
+            </div>
+            <div id="prime-keys" class="prime-keys" role="group" aria-label="掛ける素数"></div>
+            <div class="divisor-confirm">
+              <button id="apply-divisor" class="primary" type="button">くくる</button>
+              <button id="cancel-divisor" class="quiet" type="button">キャンセル</button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <aside class="history" aria-labelledby="history-title">
+        <header class="history-header">
+          <h2 id="history-title">変形の記録</h2>
+          <span id="step-count">0 手</span>
+        </header>
+        <p id="total-cost" class="total-cost" aria-live="polite">総計算負荷 0 点</p>
+        <ol id="history"></ol>
+        <details class="cost-rules">
+          <summary>計算負荷の数え方</summary>
+          <ul>
+            <li>掛け算は、位取りで処理できる先頭・末尾の0を除いた桁数の積。0や、1・10・0.1などとの掛け算は0点。</li>
+            <li>足し引きは、小数点をそろえて扱う桁数。0との足し引きは0点。同類項をまとめるときは係数を計算。</li>
+            <li>平方数の平方根は1点。くくり出し、恒等式での置き換え、約分は0点。</li>
+            <li>割り算の試作では、除数を整数にするときに移す小数点の位数と、整数化した除数の桁数と商の有効な桁数の積を数えます。10の整数乗（1、10、100など）で割る位取りは0点です。</li>
+            <li>既にくくった項を同じ因子でまとめ直すときは、その項1個につき1点。先に括弧の中を計算した場合も同じ。</li>
+          </ul>
+          <p>数値計算やまとめ直しの負担を比べる目安です。操作時間は含みません。</p>
+        </details>
+      </aside>
+    </div>
+
+    <section id="result" class="result" aria-labelledby="result-title" hidden>
+      <header class="result-header">
+        <h2 id="result-title" tabindex="-1"></h2>
+        <div class="result-actions">
+          <button id="replay" class="quiet" type="button">もう一度</button>
+          <button id="next" class="primary" type="button">次の問題 <span aria-hidden="true">→</span></button>
+        </div>
+      </header>
+      <div id="game-result" class="game-result" hidden>
+        <strong id="game-result-title"></strong>
+        <p id="game-result-score"></p>
+        <p id="game-breakdown"></p>
+        <ul id="game-result-combos"></ul>
+        <section id="missed-combos" aria-labelledby="missed-title" hidden>
+          <h3 id="missed-title">取り逃したコンボ</h3>
+          <ul id="missed-list"></ul>
+          <p>お手本で、どの数を選ぶと成立するかを確認できます。</p>
+        </section>
+      </div>
+      <p id="cost-verdict" class="cost-verdict" hidden></p>
+      <button id="show-example" class="primary" type="button" hidden>お手本を見る</button>
+      <section id="best-route" class="best-route" aria-labelledby="best-route-title" hidden>
+        <h3 id="best-route-title">お手本</h3>
+        <p id="demo-caption" aria-live="polite"></p>
+        <div id="demo-expression" class="expression" aria-label="お手本の式"></div>
+        <p id="demo-combo" class="combo-marker"></p>
+        <button id="demo-next" class="primary" type="button">この操作を再生</button>
+      </section>
+      <dl class="comparison">
+        <div><dt>最初の式</dt><dd id="before"></dd></div>
+        <div><dt>確認した式</dt><dd id="after"></dd></div>
+      </dl>
+      <p id="saving"></p>
+      <p id="result-cost"></p>
+    </section>
+  </main>
+</body>
+</html>
