@@ -184,4 +184,6 @@ Tortorelli, L., Tortoriello, F. S., & Veronesi, I. (2026). Enhancing Mental Calc
 
 比較・検証すべき観点は、自発的な解法選択、正答確認前の自己修正、指示なしの次元点検、未経験の問題への転移、時間を置いた定着、習得までに必要な問題数。正答率・利用回数だけを効果の指標としない。研究目的のデータ取得は通常利用と切り離し、研究倫理・同意・データ管理を別途設計する。通常利用の自主利用・成績不使用・学校による個人履歴非保有方針は維持する。
 
+逐次約分では、[解法の比較・選択](#3-計算の工夫解法の比較選択abcr)と[ゲーミフィケーション](#6-ゲーミフィケーション)に関する文献を起点に、速く正確な操作と、操作の手がかりがない場面での方略選択を別々に評価する。自動化とボタン操作への慣れ、速度と誤答率の関係、速度報酬が試し押しや練習意欲に及ぼす影響は今後の検証課題とする。[逐次約分の検証計画](../games/fraction-reduction/DESIGN.md#8-利用記録と試用で確かめること)
+
 検索語：number sense, multiplicative structure, divisibility, prime factorization, procedural flexibility, symbol sense, mathematical sensemaking, significant figures education, dimensional analysis education, self-monitoring, evaluation strategies, metacognition, transfer of learning, cognitive diagnostic assessment, Q-matrix, knowledge space theory, adaptive learning, intelligent tutoring systems, gamification, self-regulated learning.
